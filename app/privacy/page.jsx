@@ -49,6 +49,7 @@ export default function PrivacyPage() {
         <p>AI providers may process limited information on our behalf. We seek to provide only information reasonably necessary for the requested task. AI-generated content may contain errors and must not be treated as medical, legal, financial, psychological, or other professional advice.</p>
 
         <h2>4. Cookies Analytics And Advertising</h2>
+        <p>With your permission, we use Vercel Web Analytics to measure page visits, approximate country, device and referring site. It does not use analytics cookies. Your choice is saved in your browser and can be changed using Cookie Settings. We do not send birth details or reports as analytics events.</p>
         <p>We use cookies and similar technologies to operate the website, remember preferences, measure performance, and support advertising.</p>
         <p>Subject to your consent where required, we may use:</p>
         <ul>
